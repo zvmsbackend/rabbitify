@@ -7,9 +7,9 @@
     "moonbitlang/async": "0.18.1"
   },
   "readme": "README.mbt.md",
-  "repository": "",
+  "repository": "https://github.com/zvmsbackend/rabbitify",
   "license": "Apache-2.0",
-  "keywords": [],
-  "description": "",
+  "keywords": ["frontend", "commandline", "html", "rabbita"],
+  "description": "Convert HTML document to Rabbita VDom functions",
   "preferred-target": "native"
 }
