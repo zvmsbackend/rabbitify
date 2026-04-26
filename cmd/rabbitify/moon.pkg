@@ -1,6 +1,13 @@
-// import {
-//   "sennenki/rabbitify" @lib,
-// }
+import {
+  "sennenki/rabbitify" @lib,
+  "moonbitlang/core/argparse",
+  "moonbitlang/x/fs",
+  "moonbitlang/x/sys",
+  "moonbitlang/async",
+  "moonbitlang/async/stdio",
+}
+
+supported_targets = "+native"
 
 options(
   "is-main": true,
