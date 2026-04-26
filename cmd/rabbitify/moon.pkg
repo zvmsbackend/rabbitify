@@ -2,7 +2,6 @@ import {
   "sennenki/rabbitify" @lib,
   "moonbitlang/core/argparse",
   "moonbitlang/x/fs",
-  "moonbitlang/x/sys",
   "moonbitlang/async",
   "moonbitlang/async/stdio",
 }
