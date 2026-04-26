@@ -1,0 +1,36 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "sennenki/rabbitify"
+
+import {
+  "Milky2018/html/src",
+}
+
+// Values
+pub fn convert(String) -> String
+
+pub fn convert_document(@src.Document, Config) -> String
+
+pub fn convert_with(String, Config) -> String
+
+// Errors
+
+// Types and methods
+pub(all) enum ATagMode {
+  Link
+  Node
+}
+
+pub(all) struct Config {
+  module_prefix : String
+  indent : String?
+  a_tag_mode : ATagMode
+  convert_comments : Bool
+  use_named_functions : Bool
+  use_reverse_pipe : Bool
+}
+pub impl Default for Config
+
+// Type aliases
+
+// Traits
+

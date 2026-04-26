@@ -1,0 +1,7 @@
+// import {
+//   "sennenki/rabbitify" @lib,
+// }
+
+options(
+  "is-main": true,
+)
